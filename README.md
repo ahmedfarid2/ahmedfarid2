@@ -1,9 +1,9 @@
-<img width="100%" src="./assets/header.svg" alt="Ahmed Farid — Senior Software Engineer · SaaS, Mobile &amp; AI" />
+<img width="100%" src="./assets/header.svg" alt="Ahmed Farid — Senior Full-Stack Engineer · AI in Production · Real-Time SaaS" />
 
 <h3 align="center">Building scalable products and real-world systems —<br/>Laravel and Next.js at the core, Flutter and React Native when the product needs mobile.</h3>
 
 <p align="center">
-  Senior software engineer in Dubai 🇦🇪 · 6+ years in production · 27+ products shipped across 17+ countries.<br/>
+  Senior full-stack engineer in Dubai 🇦🇪 · 6+ years in production · 27+ products shipped across 17+ countries.<br/>
   Backend, web, mobile and infrastructure — one engineer across every layer.
 </p>
 
