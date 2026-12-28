@@ -1,10 +1,10 @@
-<img width="100%" src="./assets/header.svg" alt="Ahmed Farid — Senior Full-Stack Engineer · AI in Production · Real-Time SaaS" />
+<img width="100%" src="./assets/header.svg" alt="Ahmed Farid — Senior Full-Stack &amp; AI Engineer · Client-Facing Delivery" />
 
 <h3 align="center">Building scalable products and real-world systems —<br/>Laravel and Next.js at the core, Flutter and React Native when the product needs mobile.</h3>
 
 <p align="center">
-  Senior full-stack engineer in Dubai 🇦🇪 · 6+ years in production · 27+ products shipped across 17+ countries.<br/>
-  Backend, web, mobile and infrastructure — one engineer across every layer.
+  Senior full-stack &amp; AI engineer in Dubai 🇦🇪 · 6+ years in production · 27+ products shipped across 17+ countries.<br/>
+  Forward deployed engineering: scope the problem with the client, build it, run it in production.
 </p>
 
 <p align="center">
@@ -41,6 +41,7 @@
 | **Mobile** | Flutter — BLoC, Riverpod, flutter_modular · 12+ apps on the App Store and Google Play |
 | **Data** | PostgreSQL · MySQL · Redis · MongoDB · pgvector |
 | **Real-time &amp; AI** | Socket.IO · Laravel Reverb · RAG · multi-LLM gateways · TTS and image generation in production |
+| **Integrations** | Microsoft 365 · Entra ID SSO · Zoho · Google Business Profile |
 | **Infra** | AWS · Docker · GitHub Actions CI/CD · Nginx |
 
 <hr>
